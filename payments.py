@@ -31,8 +31,8 @@ PLISIO_API_BASE = "https://api.plisio.net/api/v1"
 PLISIO_EXPIRE_MIN = 60          # invoice lifetime in minutes
 PLISIO_POLL_SECONDS = 6         # how often we check the operation status
 
-LOG_CHANNEL_ID = -1003822850440 # purchase log channel (also pinned)
-BOT_LINK       = "https://t.me/ladkichut03_bot"   # deep-link base for /plan
+LOG_CHANNEL_ID = -1005842947914 # purchase log channel (also pinned)
+BOT_LINK       = "https://t.me/ZENITH_GIVEWAY_BOT"   # deep-link base for /plan
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # PLANS
