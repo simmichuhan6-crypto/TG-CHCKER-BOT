@@ -23,9 +23,9 @@ router = Router()
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 from database import PooledConn, _premium_cache, _premium_cache_ttl, get_user_lifetime_stats, get_all_lifetime_stats_totals, is_owner_user
 
-ADMIN_ID       = 8462705169
-LOG_CHANNEL_ID = -1003822850440
-BOT_LINK       = "https://t.me/ladkichut03_bot"
+ADMIN_ID       = 8794716905
+LOG_CHANNEL_ID = -1005842947914
+BOT_LINK       = "https://t.me/ZENITH_GIVEWAY_BOT"
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # DATABASE INIT
