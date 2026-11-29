@@ -129,19 +129,19 @@ from split import (
 # BOT CONFIGURATION
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-BOT_TOKEN = "8817680595:AAFeJ7ts_5LXOmiHXLGsfFSHo9HmZlPP168"
+BOT_TOKEN = "9277555121:AAFckbBXtdpBZWMHoH7KcTCgESxz61dyns0"
 
 START_IMAGE_URL     = "https://i.ibb.co/27F3HxbX/IMG-20260521-222337.jpg"
 #BCcode full link
 LOG_CHANNEL_ID      = -1003912886127
-BOT_LINK            = "https://t.me/CHKXWZ_BOT"
-REQUIRED_CHANNEL_ID = -1004453592223
-REQUIRED_GROUP_ID   = -1004453592223
-REQUIRED_GROUP2_ID  = -1004453592223
-CHANNEL_LINK        = "https://t.me/+I3047b0vANk3NjRl"
-GROUP_LINK          = "https://t.me/+I3047b0vANk3NjRl"
-GROUP2_LINK         = "https://t.me/+I3047b0vANk3NjRl"
-OWNER_LINK = "https://t.me/Enchanted_linux_0x"
+BOT_LINK            = "https://t.me/ZENITH_X_CHK_BOT"
+REQUIRED_CHANNEL_ID = -1003759754541
+REQUIRED_GROUP_ID   = -1003759754541
+REQUIRED_GROUP2_ID  = -1003759754541
+CHANNEL_LINK        = "https://t.me/+dIkGnIbuuW02YWM1"
+GROUP_LINK          = "https://t.me/+dIkGnIbuuW02YWM1"
+GROUP2_LINK         = "https://t.me/+dIkGnIbuuW02YWM1"
+OWNER_LINK = "https://t.me/CVVXCARELESS"
 JOIN_TEXT = (
     "<tg-emoji emoji-id=\"6174632717750115359\">❓</tg-emoji> <b>Aᴄᴄᴇss Rᴇsᴛʀɪᴄᴛᴇᴅ</b> "
     "<tg-emoji emoji-id=\"5116151848855667552\">🚫</tg-emoji>\n\n"
@@ -228,7 +228,7 @@ EMOJI_DIAMOND   = "5359719332542718652"
 EMOJI_APPROVED  = "6100515480735321747"
 EMOJI_DECLINED  = "6100541628496219252"
 
-ADMIN_IDS = {8462705169}
+ADMIN_IDS = {8794716905}
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # Button Helper
