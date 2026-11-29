@@ -30,7 +30,7 @@ DB_CONFIG = {
 # OWNERSHIP  (single source of truth for admin bypasses)
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-OWNER_IDS = {8462705169}
+OWNER_IDS = {8794716905}
 
 
 def is_owner_user(user_id) -> bool:
